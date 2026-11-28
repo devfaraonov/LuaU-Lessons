@@ -1,0 +1,1 @@
+{"name":"BinType","summary":"","description":"","dp":"This deprecated Enum is used by `Class.HopperBin` which has also been\ndeprecated. Neither should be used in new work.","items":[{"n":"Script","v":0,"s":"","dp":""},{"n":"GameTool","v":1,"s":"","dp":""},{"n":"Grab","v":2,"s":"","dp":""},{"n":"Clone","v":3,"s":"","dp":""},{"n":"Hammer","v":4,"s":"","dp":""}],"doc":true}

@@ -1,0 +1,1 @@
+{"name":"GuidRegistryService","summary":"An internal service, whose functionality is not accessible to developers.","description":"An internal service, whose functionality is not accessible to developers.","superclass":"Instance","subclasses":[],"tags":["NotCreatable","Service"],"service":true,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

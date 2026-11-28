@@ -1,0 +1,1 @@
+{"name":"BranchStatus","summary":"","description":"","dp":"","items":[{"n":"Draft","v":0,"s":"","dp":""},{"n":"ReadyToMerge","v":1,"s":"","dp":""},{"n":"Merged","v":2,"s":"","dp":""},{"n":"Archived","v":3,"s":"","dp":""}],"doc":false}

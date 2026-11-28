@@ -1,0 +1,1 @@
+{"name":"GameDownloadStartResult","summary":"","description":"","dp":"","items":[{"n":"Started","v":0,"s":"","dp":""},{"n":"AlreadyDownloading","v":1,"s":"","dp":""},{"n":"GameDownloadInProgress","v":2,"s":"","dp":""},{"n":"NotOnWiFi","v":3,"s":"","dp":""},{"n":"NetworkMetered","v":4,"s":"","dp":""},{"n":"LowPowerMode","v":5,"s":"","dp":""}],"doc":false}

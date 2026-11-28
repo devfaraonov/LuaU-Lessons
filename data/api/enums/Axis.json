@@ -1,0 +1,1 @@
+{"name":"Axis","summary":"One of the 3D axes.","description":"The Axis Enum represents the X, Y and Z axes. Primarily this Enum is used with\n`Class.ArcHandles` and `Class.Handles`.","dp":"","items":[{"n":"X","v":0,"s":"The X axis.","dp":""},{"n":"Y","v":1,"s":"The Y axis.","dp":""},{"n":"Z","v":2,"s":"The Z axis.","dp":""}],"doc":true}

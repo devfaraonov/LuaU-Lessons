@@ -1,0 +1,1 @@
+{"name":"GameDownloadPhase","summary":"","description":"","dp":"","items":[{"n":"FetchingManifest","v":0,"s":"","dp":""},{"n":"CheckingGuards","v":1,"s":"","dp":""},{"n":"Downloading","v":2,"s":"","dp":""}],"doc":false}

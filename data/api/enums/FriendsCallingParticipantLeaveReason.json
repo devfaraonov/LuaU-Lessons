@@ -1,0 +1,1 @@
+{"name":"FriendsCallingParticipantLeaveReason","summary":"","description":"","dp":"","items":[{"n":"None","v":0,"s":"","dp":""},{"n":"Hangup","v":1,"s":"","dp":""},{"n":"Declined","v":2,"s":"","dp":""},{"n":"Missed","v":3,"s":"","dp":""},{"n":"Removed","v":4,"s":"","dp":""},{"n":"Failed","v":5,"s":"","dp":""},{"n":"TimedOut","v":6,"s":"","dp":""}],"doc":false}

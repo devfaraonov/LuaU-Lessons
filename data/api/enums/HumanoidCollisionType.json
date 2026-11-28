@@ -1,0 +1,1 @@
+{"name":"HumanoidCollisionType","summary":"The collision `Class.Humanoid` uses.","description":"Enum to select the `Class.Humanoid.CollisionType`.","dp":"","items":[{"n":"OuterBox","v":0,"s":"Dynamically sized collision boxes based on mesh sizes.","dp":""},{"n":"InnerBox","v":1,"s":"Fixed size collision boxes, similar to the classic avatar collision.","dp":""}],"doc":true}

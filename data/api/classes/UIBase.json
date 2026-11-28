@@ -1,0 +1,1 @@
+{"name":"UIBase","summary":"`Class.UIBase` is the base class for UI layout and constraint classes.","description":"`Class.UIBase` is the base class for UI layout and constraint classes.","superclass":"Instance","subclasses":["UIComponent"],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

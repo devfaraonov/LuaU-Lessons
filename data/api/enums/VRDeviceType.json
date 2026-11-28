@@ -1,0 +1,1 @@
+{"name":"VRDeviceType","summary":"","description":"","dp":"","items":[{"n":"Unknown","v":0,"s":"","dp":""},{"n":"OculusRift","v":1,"s":"","dp":""},{"n":"HTCVive","v":2,"s":"","dp":""},{"n":"ValveIndex","v":3,"s":"","dp":""},{"n":"OculusQuest","v":4,"s":"","dp":""}],"doc":false}

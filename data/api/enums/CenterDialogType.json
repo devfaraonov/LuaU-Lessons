@@ -1,0 +1,1 @@
+{"name":"CenterDialogType","summary":"","description":"","dp":"","items":[{"n":"UnsolicitedDialog","v":1,"s":"","dp":""},{"n":"PlayerInitiatedDialog","v":2,"s":"","dp":""},{"n":"ModalDialog","v":3,"s":"","dp":""},{"n":"QuitDialog","v":4,"s":"","dp":""}],"doc":false}

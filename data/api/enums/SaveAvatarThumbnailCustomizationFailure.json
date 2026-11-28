@@ -1,0 +1,1 @@
+{"name":"SaveAvatarThumbnailCustomizationFailure","summary":"","description":"","dp":"","items":[{"n":"BadThumbnailType","v":1,"s":"","dp":""},{"n":"BadYRotDeg","v":2,"s":"","dp":""},{"n":"BadFieldOfViewDeg","v":3,"s":"","dp":""},{"n":"BadDistanceScale","v":4,"s":"","dp":""},{"n":"Other","v":5,"s":"","dp":""},{"n":"Throttled","v":6,"s":"","dp":""}],"doc":false}

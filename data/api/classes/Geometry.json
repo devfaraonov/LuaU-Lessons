@@ -1,0 +1,1 @@
+{"name":"Geometry","summary":"An internal Roblox service which cannot be used by developers.","description":"An ancient internal Roblox service, which appears to be responsible for all\nraw geometry shown in the game.","superclass":"Instance","subclasses":[],"tags":["NotCreatable","Service"],"service":true,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

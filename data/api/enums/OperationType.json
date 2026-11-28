@@ -1,0 +1,1 @@
+{"name":"OperationType","summary":"","description":"","dp":"","items":[{"n":"Null","v":0,"s":"","dp":""},{"n":"Union","v":1,"s":"","dp":""},{"n":"Subtraction","v":2,"s":"","dp":""},{"n":"Intersection","v":3,"s":"","dp":""},{"n":"Primitive","v":4,"s":"","dp":""}],"doc":false}

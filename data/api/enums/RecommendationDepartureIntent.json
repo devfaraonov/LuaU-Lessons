@@ -1,0 +1,1 @@
+{"name":"RecommendationDepartureIntent","summary":"","description":"","dp":"","items":[{"n":"Neutral","v":0,"s":"","dp":""},{"n":"Positive","v":1,"s":"","dp":""},{"n":"Negative","v":2,"s":"","dp":""}],"doc":false}

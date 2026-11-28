@@ -1,0 +1,1 @@
+{"name":"FriendRequestEvent","summary":"","description":"","dp":"","items":[{"n":"Issue","v":0,"s":"","dp":""},{"n":"Revoke","v":1,"s":"","dp":""},{"n":"Accept","v":2,"s":"","dp":""},{"n":"Deny","v":3,"s":"","dp":""}],"doc":false}

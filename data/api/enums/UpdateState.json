@@ -1,0 +1,1 @@
+{"name":"UpdateState","summary":"","description":"","dp":"","items":[{"n":"UpdateNotAvailable","v":0,"s":"","dp":""},{"n":"UpdateAvailable","v":1,"s":"","dp":""},{"n":"UpdateInProgress","v":2,"s":"","dp":""},{"n":"UpdateReady","v":3,"s":"","dp":""},{"n":"UpdateFailed","v":4,"s":"","dp":""}],"doc":false}

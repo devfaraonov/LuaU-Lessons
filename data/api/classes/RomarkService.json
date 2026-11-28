@@ -1,0 +1,1 @@
+{"name":"RomarkService","summary":"","description":"","superclass":"Instance","subclasses":[],"tags":["NotCreatable","Service"],"service":true,"doc":false,"dp":"","memoryCategory":"Instances","members":[{"n":"EndRemoteRomarkTest","k":"method","tg":[],"sr":"None","sw":"None","ts":"Unsafe","dp":"","s":"","d":"","doc":false,"p":[],"r":[]}]}

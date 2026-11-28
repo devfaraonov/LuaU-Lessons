@@ -1,0 +1,1 @@
+{"name":"VRTouchpad","summary":"Used to universally identify a VR touchpad that is used by either the left, or\nright hand.","description":"Used to universally identify a VR touchpad that is used by either the left, or\nright hand.","dp":"","items":[{"n":"Left","v":0,"s":"Left hand touchpad.","dp":""},{"n":"Right","v":1,"s":"Right hand touchpad.","dp":""}],"doc":true}

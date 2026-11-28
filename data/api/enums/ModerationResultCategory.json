@@ -1,0 +1,1 @@
+{"name":"ModerationResultCategory","summary":"","description":"","dp":"","items":[{"n":"ViolationDetected","v":0,"s":"","dp":""},{"n":"Borderline","v":1,"s":"","dp":""},{"n":"NoViolationDetected","v":2,"s":"","dp":""}],"doc":false}

@@ -1,0 +1,1 @@
+{"name":"TouchInputService","summary":"An internal service responsible for touch inputs on mobile devices.","description":"An internal service responsible for touch inputs on mobile devices.","superclass":"Instance","subclasses":[],"tags":["NotCreatable","Service"],"service":true,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

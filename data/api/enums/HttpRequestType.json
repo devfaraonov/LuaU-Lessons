@@ -1,0 +1,1 @@
+{"name":"HttpRequestType","summary":"","description":"","dp":"","items":[{"n":"Default","v":0,"s":"","dp":""},{"n":"MarketplaceService","v":2,"s":"","dp":""},{"n":"Players","v":7,"s":"","dp":""},{"n":"Chat","v":15,"s":"","dp":""},{"n":"Avatar","v":16,"s":"","dp":""},{"n":"Analytics","v":23,"s":"","dp":""},{"n":"Localization","v":25,"s":"","dp":""}],"doc":false}

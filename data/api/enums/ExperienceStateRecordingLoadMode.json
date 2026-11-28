@@ -1,0 +1,1 @@
+{"name":"ExperienceStateRecordingLoadMode","summary":"","description":"","dp":"","items":[{"n":"NewReplay","v":0,"s":"","dp":""},{"n":"ContiguousSlice","v":1,"s":"","dp":""},{"n":"NoncontiguousSlice","v":2,"s":"","dp":""}],"doc":false}

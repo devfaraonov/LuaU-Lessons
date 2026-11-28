@@ -1,0 +1,1 @@
+{"name":"LodDataEntity","summary":"","description":"","superclass":"Instance","subclasses":[],"tags":["NotCreatable"],"service":false,"doc":false,"dp":"","memoryCategory":"Instances","members":[{"n":"EntityLodEnabled","k":"prop","tg":["Hidden","NotReplicated"],"sr":"None","sw":"None","ts":"ReadSafe","dp":"","s":"","d":"","doc":false,"t":"bool"}]}

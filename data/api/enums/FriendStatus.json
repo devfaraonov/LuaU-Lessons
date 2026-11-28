@@ -1,0 +1,1 @@
+{"name":"FriendStatus","summary":"","description":"","dp":"","items":[{"n":"Unknown","v":0,"s":"","dp":""},{"n":"NotFriend","v":1,"s":"","dp":""},{"n":"Friend","v":2,"s":"","dp":""},{"n":"FriendRequestSent","v":3,"s":"","dp":""},{"n":"FriendRequestReceived","v":4,"s":"","dp":""}],"doc":false}

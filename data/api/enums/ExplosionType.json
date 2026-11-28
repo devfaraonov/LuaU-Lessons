@@ -1,0 +1,1 @@
+{"name":"ExplosionType","summary":"Determines whether an `Class.Explosion` creates craters when it detonates.","description":"The ExplosionType Enum is used to set the `Class.Explosion.ExplosionType`\nproperty.","dp":"","items":[{"n":"NoCraters","v":0,"s":"Explosion does not generate craters.","dp":""},{"n":"Craters","v":1,"s":"Explosion generates craters.","dp":""}],"doc":true}

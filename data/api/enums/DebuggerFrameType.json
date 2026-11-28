@@ -1,0 +1,1 @@
+{"name":"DebuggerFrameType","summary":"Call stack frame type.","description":"Call stack frame type.","dp":"","items":[{"n":"C","v":0,"s":"Call stack frame belongs to a C (native) function.","dp":""},{"n":"Lua","v":1,"s":"Call stack frame belongs to a Luau function.","dp":""}],"doc":true}

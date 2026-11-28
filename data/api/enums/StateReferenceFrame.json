@@ -1,0 +1,1 @@
+{"name":"StateReferenceFrame","summary":"","description":"","dp":"","items":[{"n":"CurrentState","v":0,"s":"","dp":""},{"n":"PreviousState","v":1,"s":"","dp":""},{"n":"LastObservedState","v":2,"s":"","dp":""}],"doc":false}

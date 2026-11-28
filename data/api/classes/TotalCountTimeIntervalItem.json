@@ -1,0 +1,1 @@
+{"name":"TotalCountTimeIntervalItem","summary":"Measures a total-count-over-time interval.","description":"A special type of `Class.StatsItem` which measures a total-count-over-time\ninterval. As of right now, this StatsItem goes unused.","superclass":"StatsItem","subclasses":[],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

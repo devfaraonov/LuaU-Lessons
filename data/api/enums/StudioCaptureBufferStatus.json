@@ -1,0 +1,1 @@
+{"name":"StudioCaptureBufferStatus","summary":"","description":"","dp":"","items":[{"n":"NotStarted","v":0,"s":"","dp":""},{"n":"Pending","v":1,"s":"","dp":""},{"n":"Ready","v":2,"s":"","dp":""},{"n":"Error","v":3,"s":"","dp":""}],"doc":true}

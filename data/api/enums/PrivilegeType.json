@@ -1,0 +1,1 @@
+{"name":"PrivilegeType","summary":"","description":"","dp":"","items":[{"n":"Banned","v":0,"s":"","dp":""},{"n":"Visitor","v":10,"s":"","dp":""},{"n":"Member","v":128,"s":"","dp":""},{"n":"Admin","v":240,"s":"","dp":""},{"n":"Owner","v":255,"s":"","dp":""}],"doc":false}

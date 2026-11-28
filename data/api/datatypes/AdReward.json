@@ -1,0 +1,1 @@
+{"name":"AdReward","summary":"A reward that can be granted to users upon watching rewarded video ads.","description":"The `AdReward` data type represents a reward that can be used to trigger a\nrewarded video ad to play on the client via\n`Class.AdService:ShowRewardedVideoAdAsync()`.","dp":"","constructors":[],"constants":[],"properties":[],"methods":[],"functions":[],"ops":[]}

@@ -1,0 +1,1 @@
+{"name":"ResamplerMode","summary":"Determines the image filtering used.","description":"Determines the image filtering used.","dp":"","items":[{"n":"Default","v":0,"s":"Bilinear filtering of the four near pixels in the image.","dp":""},{"n":"Pixelated","v":1,"s":"Nearest neighbor filtering of the closest pixel in the image.","dp":""}],"doc":true}

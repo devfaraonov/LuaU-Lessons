@@ -1,0 +1,1 @@
+{"name":"ReplicationMode","summary":"","description":"","dp":"","items":[{"n":"Automatic","v":0,"s":"","dp":""},{"n":"Low","v":1,"s":"","dp":""},{"n":"Medium","v":2,"s":"","dp":""},{"n":"High","v":3,"s":"","dp":""}],"doc":false}

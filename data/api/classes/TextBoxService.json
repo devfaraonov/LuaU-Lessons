@@ -1,0 +1,1 @@
+{"name":"TextBoxService","summary":"A service that manages a user's `Class.TextBox` state during gameplay.","description":"Engine-managed service with no scriptable members.","superclass":"Instance","subclasses":[],"tags":["NotCreatable","Service"],"service":true,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

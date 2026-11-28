@@ -1,0 +1,1 @@
+{"name":"UILayout","summary":"The base class for UI layout classes.","description":"The base class for UI layout classes.","superclass":"UIComponent","subclasses":["UIGridStyleLayout"],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

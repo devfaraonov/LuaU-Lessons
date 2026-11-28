@@ -1,0 +1,1 @@
+{"name":"ChannelSelectorSoundEffect","summary":"","description":"","superclass":"CustomSoundEffect","subclasses":[],"tags":["NotCreatable"],"service":false,"doc":false,"dp":"","memoryCategory":"Instances","members":[{"n":"Channel","k":"prop","tg":[],"sr":"None","sw":"None","ts":"ReadSafe","dp":"","s":"","d":"","doc":false,"t":"int"}]}

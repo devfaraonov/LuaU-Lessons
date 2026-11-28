@@ -1,0 +1,1 @@
+{"name":"ScreenshotCapture","summary":"A child class of `Class.Capture` for screenshots.","description":"A child class of `Class.Capture` for screenshots.","superclass":"Capture","subclasses":[],"tags":["NotCreatable","NotReplicated"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

@@ -1,0 +1,1 @@
+{"name":"AnnotationRequestType","summary":"","description":"","dp":"","items":[{"n":"Unknown","v":0,"s":"","dp":""},{"n":"Create","v":1,"s":"","dp":""},{"n":"Resolve","v":2,"s":"","dp":""},{"n":"Delete","v":3,"s":"","dp":""},{"n":"Edit","v":4,"s":"","dp":""}],"doc":false}

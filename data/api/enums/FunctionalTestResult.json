@@ -1,0 +1,1 @@
+{"name":"FunctionalTestResult","summary":"Status of a single functional test run.","description":"Represents the outcome of a single functional test run.","dp":"","items":[{"n":"Passed","v":0,"s":"The test run was successful.","dp":""},{"n":"Warning","v":1,"s":"The test run is potentially unstable.","dp":""},{"n":"Error","v":2,"s":"The test run failed.","dp":""}],"doc":true}

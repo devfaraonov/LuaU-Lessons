@@ -1,0 +1,1 @@
+{"name":"ReflectionMetadataClasses","summary":"An internal object which cannot be used by developers.","description":"Acts as a `Class.Folder` for `Class.ReflectionMetadataClass` objects.","superclass":"Instance","subclasses":[],"tags":[],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

@@ -1,0 +1,1 @@
+{"name":"HttpCachePolicy","summary":"","description":"","dp":"","items":[{"n":"None","v":0,"s":"","dp":""},{"n":"Full","v":1,"s":"","dp":""},{"n":"DataOnly","v":2,"s":"","dp":""},{"n":"Default","v":3,"s":"","dp":""},{"n":"InternalRedirectRefresh","v":4,"s":"","dp":""}],"doc":false}

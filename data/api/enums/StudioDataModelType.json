@@ -1,0 +1,1 @@
+{"name":"StudioDataModelType","summary":"","description":"","dp":"","items":[{"n":"Edit","v":0,"s":"","dp":""},{"n":"PlayClient","v":1,"s":"","dp":""},{"n":"PlayServer","v":2,"s":"","dp":""},{"n":"Standalone","v":3,"s":"","dp":""},{"n":"None","v":4,"s":"","dp":""}],"doc":false}

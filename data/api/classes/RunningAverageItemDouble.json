@@ -1,0 +1,1 @@
+{"name":"RunningAverageItemDouble","summary":"Measures the runtime average of a **double** value.","description":"A special type of `Class.StatsItem` which measures the runtime average of an\ninternal **double** value.","superclass":"StatsItem","subclasses":[],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

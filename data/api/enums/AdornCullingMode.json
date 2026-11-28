@@ -1,0 +1,1 @@
+{"name":"AdornCullingMode","summary":"Culling method used for adornments.","description":"Used by `Class.HandleAdornment` to determine how it is culled.","dp":"","items":[{"n":"Automatic","v":0,"s":"Automatically culls adornment based on distance.","dp":""},{"n":"Never","v":1,"s":"Never culls adornment. Adornment is always visible.","dp":""}],"doc":true}

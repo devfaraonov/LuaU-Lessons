@@ -1,0 +1,1 @@
+{"name":"UIConstraint","summary":"The base class for UI constraint classes.","description":"The base class for UI constraint classes.","superclass":"UIComponent","subclasses":["UIAspectRatioConstraint","UISizeConstraint","UITextSizeConstraint"],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

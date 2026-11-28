@@ -1,0 +1,1 @@
+{"name":"FilterResult","summary":"Used to determine the result of a text filter request.","description":"Used to determine the result of a text filter request.","dp":"","items":[{"n":"Accepted","v":0,"s":"Text accepted by filter.","dp":""},{"n":"Rejected","v":1,"s":"Text rejected by filter.","dp":""}],"doc":true}

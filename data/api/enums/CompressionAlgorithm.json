@@ -1,0 +1,1 @@
+{"name":"CompressionAlgorithm","summary":"A compression algorithm to use in `Class.EncodingService` methods.","description":"A compression algorithm to use in `Class.EncodingService` methods.","dp":"","items":[{"n":"Zstd","v":0,"s":"Used to perform compression using\n[Zstandard](https://en.wikipedia.org/wiki/Zstd) compression, also known as\nzstd.","dp":""}],"doc":true}

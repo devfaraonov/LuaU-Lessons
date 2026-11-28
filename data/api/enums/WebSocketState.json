@@ -1,0 +1,1 @@
+{"name":"WebSocketState","summary":"","description":"","dp":"","items":[{"n":"Connecting","v":0,"s":"","dp":""},{"n":"Open","v":1,"s":"","dp":""},{"n":"Closing","v":2,"s":"","dp":""},{"n":"Closed","v":3,"s":"","dp":""}],"doc":false}

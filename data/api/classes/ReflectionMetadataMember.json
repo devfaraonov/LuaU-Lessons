@@ -1,0 +1,1 @@
+{"name":"ReflectionMetadataMember","summary":"An internal object which cannot be used by developers.","description":"ReflectionMetadataMember represents either a `Function`, `YieldFunction`, or\n`Property` in Roblox's ReflectionMetadata.","superclass":"ReflectionMetadataItem","subclasses":[],"tags":[],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

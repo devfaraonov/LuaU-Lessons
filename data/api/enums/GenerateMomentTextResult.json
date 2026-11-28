@@ -1,0 +1,1 @@
+{"name":"GenerateMomentTextResult","summary":"","description":"","dp":"","items":[{"n":"Success","v":0,"s":"","dp":""},{"n":"Pending","v":1,"s":"","dp":""},{"n":"Failed","v":2,"s":"","dp":""},{"n":"Filtered","v":3,"s":"","dp":""}],"doc":false}

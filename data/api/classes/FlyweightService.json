@@ -1,0 +1,1 @@
+{"name":"FlyweightService","summary":"","description":"","superclass":"Instance","subclasses":["CSGDictionaryService","NonReplicatedCSGDictionaryService"],"tags":["Service"],"service":true,"doc":false,"dp":"","memoryCategory":"Instances","members":[]}

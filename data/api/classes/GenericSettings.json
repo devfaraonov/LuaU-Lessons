@@ -1,0 +1,1 @@
+{"name":"GenericSettings","summary":"The abstract class for settings database classes.","description":"The abstract class for settings database classes.","superclass":"ServiceProvider","subclasses":["GlobalSettings","UserSettings"],"tags":["NotCreatable"],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}

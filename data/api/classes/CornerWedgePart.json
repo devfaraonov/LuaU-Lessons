@@ -1,0 +1,1 @@
+{"name":"CornerWedgePart","summary":"A type of `Class.BasePart` that has a corner wedge shape.","description":"This is a corner piece which has the same properties as a `Class.Part`.","superclass":"BasePart","subclasses":[],"tags":[],"service":false,"doc":true,"dp":"","memoryCategory":"Instances","members":[]}
